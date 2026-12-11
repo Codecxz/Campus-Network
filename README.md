@@ -1,2 +1,2 @@
 # Campus-Network
-DMVPN, VLANs, Etherchannel, Trunking, OSPF
+IP addressing, DMVPN, VLANs, Etherchannel (LACP & PAGP), Trunking, OSPF
